@@ -31,7 +31,7 @@
 - The right 64-bit part is the `interface identifier`, or `interface ID`, or `IID`, which is used to identify host's network interface.
 ### IPv6 Address Types and Scopes ###
 | Addresses      | Description | Range | Scope |
-| ----------- | ----------- | ----------- | ----------- |
+| :----------- | :----------- | :----------- | :----------- |
 |Link-Local| ... | fe80::/10 | Link |
 |Global Unicast| ... | 2000::/3 | Global |
 |Unique Local (ULA)| ... | fc00::/7 | Global |
