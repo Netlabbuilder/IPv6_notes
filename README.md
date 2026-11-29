@@ -1,4 +1,8 @@
 # IPv6_notes
+## Terms ##
+|Acronym| Full Form |
+|-|-|
+|ND| Neighbor Discovery|
 ## IPv6 Address Space
 - [IANA IPv6 Address Space](https://www.iana.org/assignments/ipv6-address-space)
 - [IANA IPv6 Global Unicast Address Space](https://www.iana.org/assignments/ipv6-unicast-address-assignments)
@@ -34,4 +38,6 @@
 ### IPv6 Multicast Addresses ###
 - In IPv6, there are no broadcast addresses.
 - In Ipv6, there are only multicast, unicast and anycast addresses.
+### IPv6 Protocols ###
+- Neighbor Discovery 
 
