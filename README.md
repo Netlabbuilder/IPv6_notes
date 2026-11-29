@@ -1,7 +1,7 @@
 # IPv6_notes
 ## Terms ##
 |Acronym| Full Form |
-|-|-|
+|:-|:-|
 | ND | Neighbor Discovery |
 | NUD | Neighbor Unreachability Detection |
 | DAD | Duplicate Address Detection |
@@ -43,7 +43,12 @@
 ### IPv6 Protocols ###
 #### Neighbor Discovery (ND)
 - Neighbor Discovery uses five different ICMPv6 packet types:
-    |Type|Meaning|
-    |-|-|
-    |Router Solicitation | ICMPv6 Type 133 |
+  
+    |ICMPv6 Name| ICMPv6 Type|
+    |:-|:-|
+    | Router Solicitation | 133 |
+    | Router Advertisement | 134 |
+    | Neighbor Solicitation | 135 |
+    | Neighbor Advertisement | 136 |
+    | Redirect | 137 |
 
