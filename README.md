@@ -47,6 +47,7 @@
 - In IPv6, there are only multicast, unicast and anycast addresses.
 ### IPv6 Protocols ###
 #### Neighbor Discovery (ND)
+- To find out the MAC address of a network interface.
 - Neighbor Discovery uses five different ICMPv6 packet types:
   
     |ICMPv6 Name| ICMPv6 Type|
