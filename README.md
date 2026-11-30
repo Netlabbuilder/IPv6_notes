@@ -3,8 +3,11 @@
 |Acronym| Full Form |
 |:-|:-|
 | ND | Neighbor Discovery |
+| NDP | Neighbor Discovery Protocol |
 | NUD | Neighbor Unreachability Detection |
 | DAD | Duplicate Address Detection |
+| SLAAC | Stateless Address Auto-Configuration |
+| EUI-64 | Extended Unique Identifier 64-bit |
 ## IPv6 Address Space
 - [IANA IPv6 Address Space](https://www.iana.org/assignments/ipv6-address-space)
 - [IANA IPv6 Global Unicast Address Space](https://www.iana.org/assignments/ipv6-unicast-address-assignments)
@@ -51,4 +54,6 @@
     | Neighbor Solicitation | 135 |
     | Neighbor Advertisement | 136 |
     | Redirect | 137 |
+#### Stateless Address Auto-Configuration (SLAAC)
+#### DHCPv6
 
