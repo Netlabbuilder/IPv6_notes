@@ -64,3 +64,5 @@
 #### Path MTU Discovery
 - Routers do not fragment IPv6 packets, as they do for IPv4.
 - Hosts are "strongly recommended" to implement PMTUD to take advantage of MTUs that are greater than the smallest MTU of 1280 octets.
+- PMTUD uses ICMPv6 error message Type 2, Packet Too Big, for its operation.
+- A sender who gets the error message will try to send the IPv6 packet again with a smaller size.
