@@ -57,4 +57,5 @@
     | Redirect | 137 |
 #### Stateless Address Auto-Configuration (SLAAC)
 #### DHCPv6
+#### Path MTU Discovery
 
