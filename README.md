@@ -58,6 +58,8 @@
     | Neighbor Advertisement | 136 |
     | Redirect | 137 |
 #### Stateless Address Auto-Configuration (SLAAC)
+- To automatically generate an IPv6 address.
+- Duplicate Address Detection (DAD) is part of SLAAC and it used to checks if an IPv6 address is unique on the link before it can be used.
 #### DHCPv6
 #### Path MTU Discovery
 - Routers do not fragment IPv6 packets, as they do for IPv4.
