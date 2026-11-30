@@ -71,6 +71,18 @@
 - A sender who gets the error message will try to send the IPv6 packet again with a smaller size.
 ### Regional Internet Registries (RIRs) - Local Internet Registries (LIRs)
 - Allocation
+  - A Regional Internet Registry (RIR) will provide Local Internet Registries (LIRs) with a block of IP addresses that are reserved for future use.
+  - The allocations are unused address space.
+  - The minimum block size the RIR can allocate is /32.
 - Assignment
-- a Provider Aggregatable (PA) address space
-- a Provider Independent (PI) address space.
+  - A block of addresses that comes from an allocation and is used:
+    - For LIR own network infrastructure.
+    - For an End User (customer) network. 
+- Provider Aggregatable (PA)
+  - RIR allocates PA space to an LIR and then the LIR can use it to make assignments.
+  - PA space remains with the LIR and, in case the customer wants to change to a different ISP, the customer has to renumber their network. 
+- Provider Independent (PI)
+  - PI Assignments are made directly by the RIR to the End User (the customer) through a sponsoring LIR.
+  - If the End User wants to change their ISP, they can take the address space with them without having to renumber.
+  - The minimum PI assignment size is a /48.
+
