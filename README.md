@@ -58,7 +58,6 @@
     | Neighbor Solicitation | 135 |
     | Neighbor Advertisement | 136 |
     | Redirect | 137 |
-- 
 #### Stateless Address Auto-Configuration (SLAAC)
 - To automatically generate an IPv6 address.
 - Duplicate Address Detection (DAD) is part of SLAAC and it used to checks if an IPv6 address is unique on the link before it can be used.
@@ -70,3 +69,8 @@
 - Hosts are "strongly recommended" to implement PMTUD to take advantage of MTUs that are greater than the smallest MTU of 1280 octets.
 - PMTUD uses ICMPv6 error message Type 2, `Packet Too Big`, for its operation.
 - A sender who gets the error message will try to send the IPv6 packet again with a smaller size.
+### Regional Internet Registries (RIRs) - Local Internet Registries (LIRs)
+- Allocation
+- Assignment
+- a Provider Aggregatable (PA) address space
+- a Provider Independent (PI) address space.
