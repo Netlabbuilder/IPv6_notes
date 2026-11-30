@@ -8,7 +8,8 @@
 | DAD | Duplicate Address Detection |
 | SLAAC | Stateless Address Auto-Configuration |
 | EUI-64 | Extended Unique Identifier 64-bit |
-| DHCPv6 | Dynamic Host Configuration Protocol version 6 | 
+| DHCPv6 | Dynamic Host Configuration Protocol version 6 |
+| PMTUD | Path Maximum Transmission Unit Discovery |
 ## IPv6 Address Space
 - [IANA IPv6 Address Space](https://www.iana.org/assignments/ipv6-address-space)
 - [IANA IPv6 Global Unicast Address Space](https://www.iana.org/assignments/ipv6-unicast-address-assignments)
