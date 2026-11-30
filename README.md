@@ -59,4 +59,5 @@
 #### Stateless Address Auto-Configuration (SLAAC)
 #### DHCPv6
 #### Path MTU Discovery
-
+- Routers do not fragment IPv6 packets, as they do for IPv4.
+- Hosts are "strongly recommended" to implement PMTUD to take advantage of MTUs that are greater than the smallest MTU of 1280 octets.
