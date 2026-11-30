@@ -39,7 +39,7 @@
 
 ### IPv6 Multicast Addresses ###
 - In IPv6, there are no broadcast addresses.
-- In Ipv6, there are only multicast, unicast and anycast addresses.
+- In IPv6, there are only multicast, unicast and anycast addresses.
 ### IPv6 Protocols ###
 #### Neighbor Discovery (ND)
 - Neighbor Discovery uses five different ICMPv6 packet types:
