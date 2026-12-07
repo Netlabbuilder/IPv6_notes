@@ -65,6 +65,7 @@
 - The Auto-Configuration process includes: generating a link-local address, checking for duplicates on the link, searching for a router, generating a global unicast address and then using DAD for that address as well.
 
 #### DHCPv6
+- Always remember that DHCPv6 servers do not provide any routing information.
 #### Path MTU Discovery
 - Routers do not fragment IPv6 packets, as they do for IPv4.
 - Hosts are "strongly recommended" to implement PMTUD to take advantage of MTUs that are greater than the smallest MTU of 1280 octets.
