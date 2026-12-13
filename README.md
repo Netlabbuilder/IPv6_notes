@@ -38,8 +38,8 @@
 ### IPv6 Address Types and Scopes ###
 | Addresses      | Description | Range | Scope |
 | :----------- | :----------- | :----------- | :----------- |
-|Link-Local| ... | fe80::/10 | Link |
-|Global Unicast| ... | 2000::/3 | Global |
+|Link-Local (LLA)| ... | fe80::/10 | Link |
+|Global Unicast (GUA)| ... | 2000::/3 | Global |
 |Unique Local (ULA)| ... | fc00::/7 | Global |
 |Multicast| ... | ff00::/8 | Variable |
 
