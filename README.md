@@ -87,4 +87,6 @@
   - PI Assignments are made directly by the RIR to the End User (the customer) through a sponsoring LIR.
   - If the End User wants to change their ISP, they can take the address space with them without having to renumber.
   - The minimum PI assignment size is a /48.
-
+## Best Current Operational Practice for Operators: IPv6 prefix assignment and subnetting
+- [RIPE documents - RIPE-690](https://www.ripe.net/publications/docs/ripe-690/)
+- [APIC Blog](https://blog.apnic.net/2023/04/04/ipv6-architecture-and-subnetting-guide-for-network-engineers-and-operators/)
