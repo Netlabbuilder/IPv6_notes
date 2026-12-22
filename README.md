@@ -90,3 +90,6 @@
 ## Best Current Operational Practice for Operators: IPv6 prefix assignment and subnetting
 - [RIPE documents - RIPE-690](https://www.ripe.net/publications/docs/ripe-690/)
 - [APIC Blog](https://blog.apnic.net/2023/04/04/ipv6-architecture-and-subnetting-guide-for-network-engineers-and-operators/)
+## Further Reading
+- [RIPE Labs - Deploying IPv6-Mostly Access Networks](https://labs.ripe.net/author/ondrej_caletka_1/deploying-ipv6-mostly-access-networks/)
+
